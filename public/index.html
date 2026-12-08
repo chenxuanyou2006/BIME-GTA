@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIME GTA｜台大生機系文字冒險 RPG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- 1. 開始畫面：純淨封面圖，不加任何文字或按鈕，按任意鍵開始 -->
+    <section id="screen-title" class="screen active" tabindex="0">
+      <img id="cover-image" src="/assets/cover.jpg" alt="BIME GTA" />
+    </section>
+
+    <!-- 2. API 設定／輸入畫面 -->
+    <section id="screen-api" class="screen">
+      <div class="card-panel wide-card">
+        <h2>🔑 LLM API 設定</h2>
+        <p class="muted">本遊戲由瀏覽器本機記憶 API 設定，透過本機伺服器呼叫你指定的 OpenAI-Compatible 模型來理解自由文字行動與生成 NPC 對話。</p>
+
+        <div class="notice-box warning-notice">
+          <strong>⚠️ 資安與隱私提醒：</strong>
+          API Key 僅保存於你目前瀏覽器的本機儲存空間（<code>localStorage</code>），不會寫入遊戲存檔、程式碼或匯出 JSON。切勿於公用電腦保留金鑰。
+        </div>
+
+        <div class="form-grid">
+          <label>
+            <span>API Provider</span>
+            <select id="api-provider"></select>
+          </label>
+          <label>
+            <span>API Endpoint URL</span>
+            <input id="api-endpoint" type="text" placeholder="https://api.openai.com/v1" />
+          </label>
+          <label>
+            <span>模型名稱（預設參考 nlp_lab：gpt-5-nano）</span>
+            <div class="inline-row">
+              <select id="api-model-preset"></select>
+              <input id="api-model" type="text" placeholder="gpt-5-nano" />
+            </div>
+          </label>
+          <label>
+            <span>API Key（預設遮蔽顯示）</span>
+            <div class="inline-row">
+              <input id="api-key" type="password" autocomplete="off" placeholder="sk-..." />
+              <button id="btn-toggle-key" type="button" class="btn-secondary">顯示</button>
+              <button id="btn-clear-key" type="button" class="btn-danger-outline">清除</button>
+            </div>
+          </label>
+          <label>
+            <span>連線模式</span>
+            <select id="api-conn-mode">
+              <option value="proxy">本機 Python 伺服器代理（推薦，解決 CORS）</option>
+              <option value="direct">瀏覽器直接連線 API（純前端直連）</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="api-test-status" class="status-msg"></div>
+
+        <div class="btn-row">
+          <button id="btn-test-api" class="btn-primary" type="button">測試連線</button>
+          <button id="btn-api-continue" class="btn-success" type="button" disabled>連線成功，進入存檔選擇</button>
+          <button id="btn-api-skip" class="btn-secondary" type="button">稍後設定（部分 LLM 功能將提示設定）</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 四個存檔槽選擇畫面 -->
+    <section id="screen-saves" class="screen">
+      <div class="card-panel wide-card">
+        <div class="header-between">
+          <h2>💾 選擇存檔槽（SLOT 1 – 4）</h2>
+          <button id="btn-back-to-api" class="btn-secondary" type="button">← 返回 API 設定</button>
+        </div>
+        <p class="muted">每個存檔槽獨立記錄你的角色、台大校園世界狀態與任務進度（不含 API Key）。</p>
+        <div id="save-slots-grid" class="save-slots-grid"></div>
+        <input id="import-file-input" type="file" accept=".json,application/json" style="display:none" />
+      </div>
+    </section>
+
+    <!-- 4. 角色創建畫面 -->
+    <section id="screen-create" class="screen">
+      <div class="card-panel wide-card">
+        <div class="header-between">
+          <h2>🧑‍🎓 創建生機系冒險角色</h2>
+          <button id="btn-create-back" class="btn-secondary" type="button">← 返回存檔選擇</button>
+        </div>
+
+        <div class="create-sections">
+          <div class="create-block">
+            <h3>A. 選擇性別稱呼</h3>
+            <div class="radio-row">
+              <label class="chip-radio"><input type="radio" name="gender" value="男性" checked /> 男性（先生／帥哥）</label>
+              <label class="chip-radio"><input type="radio" name="gender" value="女性" /> 女性（小姐／美女）</label>
+              <label class="chip-radio"><input type="radio" name="gender" value="自訂" /> 自訂稱呼</label>
+            </div>
+            <input id="create-gender-custom" type="text" placeholder="請輸入自訂稱呼（例如：同學、博士、外星訪客）" style="display:none; margin-top:8px;" />
+          </div>
+
+          <div class="create-block">
+            <h3>B &amp; C. 角色名稱、年級、個性與背景</h3>
+            <div class="form-grid two-col">
+              <label>
+                <span>角色名稱（不可為空）</span>
+                <input id="create-name" type="text" maxlength="32" placeholder="輸入你的台大生機系角色名稱" />
+              </label>
+              <label>
+                <span>年級</span>
+                <select id="create-grade">
+                  <option value="大一">大一</option>
+                  <option value="大二" selected>大二</option>
+                  <option value="大三">大三</option>
+                  <option value="大四">大四</option>
+                  <option value="碩一">碩一</option>
+                  <option value="碩二">碩二</option>
+                  <option value="博士班">博士班</option>
+                </select>
+              </label>
+              <label>
+                <span>個性</span>
+                <input id="create-personality" type="text" maxlength="40" placeholder="例如：好奇愛問、沉穩冷靜、熱血直率" />
+              </label>
+              <label>
+                <span>背景／興趣</span>
+                <input id="create-background" type="text" maxlength="60" placeholder="例如：愛修感測器與深夜逛校園的生機系學生" />
+              </label>
+              <label style="grid-column: 1 / -1;">
+                <span>預設身分</span>
+                <input type="text" value="台大生物機電工程學系學生（初始持有：生機學生證、神秘的信）" disabled />
+              </label>
+            </div>
+          </div>
+
+          <div class="create-block">
+            <div class="header-between">
+              <h3>D. 初始能力值（0 – 100）</h3>
+              <div class="btn-row compact">
+                <button id="btn-roll-stats" class="btn-primary" type="button">🎲 LLM 骰點（50–90）</button>
+                <button id="btn-manual-stats" class="btn-secondary" type="button">✍️ 我要決定自己的命運（自訂數值）</button>
+              </div>
+            </div>
+            <p id="create-stats-comment" class="muted">預設可由 LLM 依角色設定生成 50 至 90 之間的數值，或自行輸入 0 至 100 的整數。</p>
+            <div class="stats-create-grid">
+              <label><span>❤️ 生命</span><input id="stat-health" type="number" min="0" max="100" value="75" disabled /></label>
+              <label><span>⚡ 體力</span><input id="stat-stamina" type="number" min="0" max="100" value="75" disabled /></label>
+              <label><span>💪 力量</span><input id="stat-strength" type="number" min="0" max="100" value="65" disabled /></label>
+              <label><span>🧠 智商</span><input id="stat-intelligence" type="number" min="0" max="100" value="78" disabled /></label>
+              <label><span>✨ 容貌</span><input id="stat-appearance" type="number" min="0" max="100" value="70" disabled /></label>
+            </div>
+          </div>
+        </div>
+
+        <div id="create-error" class="status-msg error"></div>
+        <div class="btn-row">
+          <button id="btn-confirm-create" class="btn-success" type="button">確認創建並進入台大校門口 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 滿版文字冒險主畫面（圖案為輔：NPC 頭像對話框 / 移動地圖動畫） -->
+    <section id="screen-game" class="screen">
+      <div class="fulltext-shell">
+        <!-- 頂部像素工具列與時鐘 -->
+        <header class="top-pixel-bar">
+          <div class="top-nav-btns">
+            <button id="btn-open-travel" class="hud-icon-btn travel-btn" title="移動到其他台大校園地點">🚶 移動</button>
+            <button id="btn-icon-map" class="hud-icon-btn" title="地圖 (M)">🗺️ 地圖</button>
+            <button id="btn-icon-bag" class="hud-icon-btn" title="背包 (B)">🎒 背包</button>
+            <button id="btn-icon-ach" class="hud-icon-btn" title="成就">🏆 成就</button>
+            <button id="btn-icon-settings" class="hud-icon-btn" title="設定">⚙️ 設定</button>
+            <button id="btn-vehicle-toggle" class="hud-icon-btn" style="display:none;" type="button">🚲 上/下車</button>
+          </div>
+
+          <div class="top-clock-box">
+            <span id="hud-game-time" class="clock-time">第 1 天 08:00 (上午)</span>
+            <span class="clock-sep">｜</span>
+            <span id="hud-location-name" class="clock-loc">台大校門口</span>
+            <span id="hud-vehicle-badge" class="vehicle-pill" style="display:none;"></span>
+          </div>
+        </header>
+
+        <!-- 通緝狀態：Undertale 風格躲避追捕戰（1★～5★皆觸發，出現於畫面正上方） -->
+        <div id="wanted-pursuit-box" class="wanted-pursuit-box" style="display:none;">
+          <div class="pursuit-header">
+            <span id="pursuit-title">🚨 通緝追捕中！用 WASD 操控紅心閃避彈幕！</span>
+            <span id="pursuit-timer" class="pursuit-timer">剩餘 30.0 秒</span>
+          </div>
+          <canvas id="pursuit-canvas" width="520" height="190"></canvas>
+          <div id="pursuit-subhint" class="pursuit-subhint">撐過 30 秒即可解除通緝！星級越高難度越高，被打到會扣血，歸零將死亡！</div>
+        </div>
+
+        <!-- 玩家狀態列 -->
+        <div class="status-panel">
+          <div class="player-title-row">
+            <strong id="hud-player-name" class="player-name-ellipsis">生機系學生</strong>
+            <span id="hud-money" class="money-tag">$500</span>
+            <span id="hud-wanted" class="wanted-stars" title="通緝星級 (0-5)">☆☆☆☆☆</span>
+            <div class="attrs-inline">
+              <span>💪力:<strong id="hud-str">65</strong></span>
+              <span>🧠智:<strong id="hud-iq">78</strong></span>
+              <span>✨貌:<strong id="hud-app">70</strong></span>
+              <span>🗡️:<strong id="hud-weapon">徒手</strong></span>
+            </div>
+          </div>
+
+          <div class="bars-grid">
+            <div class="bar-item">
+              <div class="bar-label"><span>❤️ HP</span><span id="hud-hp-text">75/75</span></div>
+              <div class="progress-track"><div id="hud-hp-bar" class="progress-fill hp-fill"></div></div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label"><span>⚡ SP</span><span id="hud-stam-text">75/75</span></div>
+              <div class="progress-track"><div id="hud-stam-bar" class="progress-fill stam-fill"></div></div>
+            </div>
+          </div>
+
+          <div class="status-footer-row">
+            <div class="effects-row">
+              <div id="hud-debuffs" class="badges-wrap"></div>
+              <div id="hud-buffs" class="badges-wrap"></div>
+            </div>
+            <details class="quest-drawer">
+              <summary id="hud-quest-summary">📜 任務進度（核心 0/4）</summary>
+              <ul id="hud-quest-list"></ul>
+            </details>
+          </div>
+        </div>
+
+        <!-- 新手教學提示（可關閉） -->
+        <div id="tutorial-toast" class="tutorial-toast">
+          <div id="tutorial-text">💡 提示：本作為全文字冒險！點擊上方「🚶 移動」可前往台大各地（沒按移動不可換區）；隨時在下方輸入任何人類可做到的自由行動，或點擊附近人物／物件互動！</div>
+          <button id="btn-close-tutorial" type="button" title="關閉提示">✕</button>
+        </div>
+
+        <!-- NPC 互動頭像＋對話框（頭像在左上角，說話內容在右邊） -->
+        <div id="npc-dialogue-box" class="npc-dialogue-box" style="display:none;">
+          <div class="npc-portrait-frame">
+            <canvas id="npc-portrait-canvas" width="76" height="76"></canvas>
+          </div>
+          <div class="npc-speech-area">
+            <div class="npc-speech-header">
+              <strong id="npc-box-name">NPC</strong>
+              <span id="npc-box-meta" class="muted"></span>
+            </div>
+            <div id="npc-box-speech" class="npc-box-speech">* ……</div>
+          </div>
+        </div>
+
+        <!-- 滿版中央：模式橫幅 + 現場互動快捷列 + 冒險敘事日誌 -->
+        <main class="middle-panel">
+          <div id="mode-banner" class="mode-banner">🧭 一般行動模式</div>
+          <div id="location-nearby-bar" class="location-nearby-bar"></div>
+          <div id="context-card" class="context-card" style="display:none;"></div>
+          <div id="narrative-log" class="narrative-log"></div>
+        </main>
+
+        <!-- 下方：快捷建議填入＋文字輸入框 -->
+        <footer class="input-panel">
+          <div id="quick-chips" class="quick-chips"></div>
+          <div class="input-row">
+            <textarea id="player-input" rows="2" placeholder="輸入你想做的任何行動或對話（Enter 送出，Shift+Enter 換行）..."></textarea>
+            <button id="btn-send-input" type="button" class="btn-primary send-btn">送出</button>
+          </div>
+          <div id="input-loading" class="input-loading" style="display:none;">⏳ 正在與 LLM 溝通並驗證遊戲規則...</div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- 通用彈窗層 -->
+    <div id="modal-backdrop" class="modal-backdrop" style="display:none;">
+      <div id="modal-box" class="modal-box">
+        <div class="modal-header">
+          <h3 id="modal-title">視窗</h3>
+          <button id="btn-modal-close" class="modal-close-x" type="button">✕</button>
+        </div>
+        <div id="modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- 新手教學亮顯導覽層 -->
+    <div id="tutorial-highlight-ring" class="tutorial-highlight-ring" style="display:none;"></div>
+    <div id="tutorial-guide-card" class="tutorial-guide-card" style="display:none;">
+      <div class="tutorial-card-header">
+        <strong id="tutorial-card-title">新手教學</strong>
+        <span id="tutorial-card-step" class="muted" style="font-size:12px;">1 / 7</span>
+      </div>
+      <p id="tutorial-card-desc" class="tutorial-card-desc"></p>
+      <div class="btn-row" style="justify-content:space-between;margin-top:10px;">
+        <button id="btn-tut-skip" type="button" class="btn-secondary">跳過教學</button>
+        <div class="btn-row compact">
+          <button id="btn-tut-prev" type="button" class="btn-secondary">← 上一步</button>
+          <button id="btn-tut-next" type="button" class="btn-primary">下一步 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

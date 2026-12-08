@@ -1,0 +1,2314 @@
+{
+  "version": 2,
+  "meta": {
+    "playerName": "小屌宇",
+    "gameTimeText": "第 1 天 11:16 (上午)",
+    "locationName": "台大校園（1:1 真實地圖）",
+    "mainQuestTitle": "序章：神秘的信",
+    "lastSavedAt": "2026/12/8 下午6:38:19"
+  },
+  "player": {
+    "playerId": "player_1796709501036",
+    "name": "小屌宇",
+    "genderPresentation": "男性",
+    "grade": "大三",
+    "personality": "喜歡殺人",
+    "background": "生機系學會",
+    "identity": "台大生物機電工程學系學生",
+    "currentLocation": "台大校門口",
+    "currentScene": "ntu_campus",
+    "positionX": 485,
+    "positionY": 1830,
+    "facing": "up",
+    "health": 65,
+    "maxHealth": 89,
+    "stamina": 100,
+    "maxStamina": 100,
+    "strength": 100,
+    "intelligence": 100,
+    "appearance": 100,
+    "money": 0,
+    "wantedLevel": 0,
+    "negativeEffects": [],
+    "buffs": [],
+    "inventory": [
+      {
+        "itemId": "bime_student_id",
+        "qty": 1
+      },
+      {
+        "itemId": "mysterious_letter",
+        "qty": 1
+      },
+      {
+        "itemId": "paperclip",
+        "qty": 1
+      },
+      {
+        "itemId": "bubble_tea",
+        "qty": 6
+      }
+    ],
+    "equippedWeapon": null,
+    "ownedVehicles": [
+      "bike_gate_unlocked"
+    ],
+    "mountedVehicleId": null,
+    "currentQuestIds": [
+      "main_quest",
+      "side_liao",
+      "side_lijin",
+      "side_anson"
+    ],
+    "completedQuestIds": [],
+    "achievements": [],
+    "lastMealGameTime": 518,
+    "lastRestGameTime": -999,
+    "currentGameDateTime": 676
+  },
+  "npcs": [
+    {
+      "npcId": "liao_haoyu",
+      "name": "廖浩宇",
+      "title": "系學會長",
+      "type": "special",
+      "protectedNpc": false,
+      "location": "zhiwu_2f",
+      "x": 185,
+      "y": 205,
+      "health": 0,
+      "maxHealth": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 70,
+      "intelligence": 50,
+      "appearance": 90,
+      "genderPresentation": "男性",
+      "friendliness": 0,
+      "fear": 50,
+      "alive": false,
+      "inventory": [
+        {
+          "itemId": "bubble_tea",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#2563eb",
+      "personality": "熱情、外向、活潑，渴望愛情但是都得不到回應，遇到女性玩家會講話支支吾吾。流體力學很強，對於有誠意的玩家願意提供協助。",
+      "dialogueProfile": "講話直接、自然，常用大學生口語，對陌生人先確認來意，熟了之後相當罩得住。喜歡陳貝嘉同學。常用用語:「哇咧個騷剛」、「完全法克」、「這個不行」、「got you bro」。",
+      "sideQuestId": "side_liao",
+      "homeLocation": "zhiwu_2f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 24,
+          "affinity": 30,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在知武館 2F 活動空間處理系學會事務",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "哇咧個騷剛，這位同學，先跟你講清楚，我這邊是知武館 2F 的系學會事務，門禁不能就這樣交出去喔。你說的需求我需要看清楚來意，再談怎麼配合，別急，got you bro。你要是有正當任務，我可以幫忙看看怎麼辦，但這個不行就算了。",
+      "talkCount": 4
+    },
+    {
+      "npcId": "li_jin",
+      "name": "李晉",
+      "title": "原創工作室管理者／軍火商",
+      "type": "special",
+      "protectedNpc": false,
+      "location": "zhiwu_2f",
+      "x": 410,
+      "y": 205,
+      "health": 36,
+      "maxHealth": 60,
+      "stamina": 30,
+      "maxStamina": 50,
+      "strength": 80,
+      "intelligence": 35,
+      "appearance": 100,
+      "genderPresentation": "男性",
+      "friendliness": 15,
+      "fear": 65,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "workshop_filament",
+          "qty": 2
+        },
+        {
+          "itemId": "wrench_3d",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": "wrench_3d",
+      "spriteColor": "#7c3aed",
+      "personality": "喜歡打傳說，對技術與創意有熱情，很會使用3D列印與雷射切割工具，唱歌很好聽，手做能力強，對於有誠意的玩家願意提供協助。",
+      "dialogueProfile": "講話簡短，通常不超過一句，語氣乾脆實際。常用用語:「吃飯!」、「我要大泡!」、「要不要健!」、「你好可憐」、「好笑」、「我要去要分」、「要不要吃唐」。",
+      "sideQuestId": "side_lijin",
+      "homeLocation": "zhiwu_2f",
+      "statusEffects": [],
+      "memoryEvents": [
+        {
+          "memory_id": "mem_1796710632174_vj59",
+          "owner_npc_id": "li_jin",
+          "memory_type": "long_term",
+          "event": "李晉在知武館 201 原創工作室附近調校機器，情緒平靜",
+          "summary": "李晉在知武館 201 原創工作室附近調校機器，情緒平靜",
+          "eventId": null,
+          "participants": [
+            "player",
+            "li_jin"
+          ],
+          "locationId": "zhiwu_2f",
+          "source": "told_by_player",
+          "confidence": 0.95,
+          "importance": 2,
+          "gameTime": 646,
+          "lastUsedAt": 646
+        },
+        {
+          "memory_id": "mem_1796710640085_vuu5",
+          "owner_npc_id": "li_jin",
+          "memory_type": "long_term",
+          "event": "李晉在知武館 201 原創工作室附近調校機器，情緒平靜",
+          "summary": "李晉在知武館 201 原創工作室附近調校機器，情緒平靜",
+          "eventId": null,
+          "participants": [
+            "player",
+            "li_jin"
+          ],
+          "locationId": "zhiwu_2f",
+          "source": "told_by_player",
+          "confidence": 0.95,
+          "importance": 2,
+          "gameTime": 646,
+          "lastUsedAt": 646
+        }
+      ],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 40,
+          "affinity": 50,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在知武館 201 原創工作室附近調校機器",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "吃飯! 你這樣笑是想招人注意，還是想壓低我心裡的警戒？",
+      "talkCount": 4
+    },
+    {
+      "npcId": "mike",
+      "name": "Mike",
+      "title": "健身房魔人",
+      "type": "special",
+      "protectedNpc": false,
+      "location": "sports_center",
+      "x": 430,
+      "y": 235,
+      "health": 0,
+      "maxHealth": 150,
+      "stamina": 140,
+      "maxStamina": 140,
+      "strength": 92,
+      "intelligence": 60,
+      "appearance": 80,
+      "genderPresentation": "男性",
+      "friendliness": 17,
+      "fear": 30,
+      "alive": false,
+      "inventory": [
+        {
+          "itemId": "protein_powder",
+          "qty": 2
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#dc2626",
+      "personality": "豪爽、自信、熱愛重訓與肌肉，看重持續努力的意志力。",
+      "dialogueProfile": "三句不離蛋白質、核心肌群、RPE 與突破極限，對認真訓練的人非常欣賞。",
+      "sideQuestId": "side_mike",
+      "homeLocation": "sports_center",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 42,
+          "affinity": 52,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在綜合體育館健身房進行重訓",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "* Mike（健身房魔人）正看著你。"
+    },
+    {
+      "npcId": "mystery_npc",
+      "name": "???",
+      "title": "總圖旁的神秘哲人",
+      "type": "special",
+      "protectedNpc": false,
+      "location": "ntu_campus",
+      "x": 2350,
+      "y": 1610,
+      "health": 0,
+      "maxHealth": 110,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 50,
+      "intelligence": 96,
+      "appearance": 62,
+      "genderPresentation": "男性",
+      "friendliness": 10,
+      "fear": 30,
+      "alive": false,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#475569",
+      "personality": "自我感覺良好、神秘莫測，對校園異常事件與外星危機有深刻見解，對玩家的行為與選擇極為敏感。",
+      "dialogueProfile": "常用問題回答問題，不一次揭露全部真相。被攻擊時會表示「你是不是對我眼紅」",
+      "sideQuestId": "side_mystery",
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 36,
+          "affinity": 45,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "* ???（總圖旁的神秘哲人）正看著你。"
+    },
+    {
+      "npcId": "yeeha",
+      "name": "陳宣佑",
+      "title": "遊戲開發者",
+      "type": "special",
+      "protectedNpc": true,
+      "location": "ntu_campus",
+      "x": 3195,
+      "y": 1545,
+      "health": 999,
+      "maxHealth": 999,
+      "stamina": 999,
+      "maxStamina": 999,
+      "strength": 99,
+      "intelligence": 99,
+      "appearance": 99,
+      "genderPresentation": "男性",
+      "friendliness": 70,
+      "fear": 0,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#ec4899",
+      "personality": "聰明、古怪、幽默、掌握打破第四面牆的開發者視角。",
+      "dialogueProfile": "語氣輕鬆、幽默，對遊戲內的荒謬事件與玩家行為有獨特見解，會用打破第四道牆的方式說話。",
+      "sideQuestId": "side_yeeha",
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 56,
+          "affinity": 70,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "* 陳宣佑（遊戲開發者）正看著你。"
+    },
+    {
+      "npcId": "dean",
+      "name": "生機系系主任",
+      "title": "台大生機系主事者",
+      "type": "special",
+      "protectedNpc": true,
+      "location": "ag_machinery_3f",
+      "x": 380,
+      "y": 235,
+      "health": 160,
+      "maxHealth": 160,
+      "stamina": 120,
+      "maxStamina": 120,
+      "strength": 65,
+      "intelligence": 95,
+      "appearance": 72,
+      "genderPresentation": "女性",
+      "friendliness": 60,
+      "fear": 0,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#0f766e",
+      "personality": "正式、沉穩、具教授與主管威嚴，對生機系四大領域與校園危機極為上心，非反派人物。",
+      "dialogueProfile": "措辭嚴謹卻有教育者的溫暖，面對主角荒謬舉動常顯無奈，關鍵時刻無比可靠。",
+      "sideQuestId": "side_dean",
+      "homeLocation": "ag_machinery_3f",
+      "statusEffects": [],
+      "memoryEvents": [
+        {
+          "memory_id": "mem_1796710193772_x0bg",
+          "owner_npc_id": "dean",
+          "memory_type": "long_term",
+          "event": "與學生討論請求方式的禮儀與專業界限",
+          "summary": "與學生討論請求方式的禮儀與專業界限",
+          "eventId": null,
+          "participants": [
+            "player",
+            "dean"
+          ],
+          "locationId": "ag_machinery_3f",
+          "source": "told_by_player",
+          "confidence": 0.95,
+          "importance": 2,
+          "gameTime": 564,
+          "lastUsedAt": 564
+        }
+      ],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 48,
+          "affinity": 60,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在辦公室研究與批閱資料",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "請勿以這種方式行事。若要請客，請遵守基本禮儀與合宜的場合；若你確有研究或協助的需求，我可在辦公室安排合適的討論時間。現階段請把餐廳的請求改為具體的學術或任務需求，我會考慮如何協助。",
+      "talkCount": 1
+    },
+    {
+      "npcId": "wu_ye",
+      "name": "武爺",
+      "title": "知武館二樓神祕人物",
+      "type": "special",
+      "protectedNpc": false,
+      "location": "zhiwu_2f",
+      "x": 540,
+      "y": 235,
+      "health": 77,
+      "maxHealth": 120,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 70,
+      "intelligence": 82,
+      "appearance": 65,
+      "genderPresentation": "男性",
+      "friendliness": 20,
+      "fear": 30,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#78350f",
+      "personality": "位於知武館二樓 203 與 205 教室之間辦公室的人物，平時可自由拜訪交談。",
+      "dialogueProfile": "沉穩低調，對知武館的歷史與日常瞭若指掌。",
+      "homeLocation": "zhiwu_2f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 44,
+          "affinity": 55,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在知武館二樓辦公室泡茶",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "* 武爺（知武館二樓神祕人物）正看著你。"
+    },
+    {
+      "npcId": "shan_shan",
+      "name": "珊珊姐",
+      "title": "農機館 2F 系辦行政人員",
+      "type": "general",
+      "location": "ag_machinery_2f",
+      "x": 240,
+      "y": 210,
+      "health": 90,
+      "maxHealth": 90,
+      "stamina": 90,
+      "maxStamina": 90,
+      "strength": 45,
+      "intelligence": 85,
+      "appearance": 72,
+      "genderPresentation": "女性",
+      "friendliness": 70,
+      "fear": 10,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#db2777",
+      "personality": "熟稔生機系大小行政事務，親切且做事俐落。",
+      "dialogueProfile": "常提醒學生注意系館門禁時間（農機館晚上 9 點後禁止刷入）與表格期限。",
+      "homeLocation": "ag_machinery_2f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 56,
+          "affinity": 70,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在農機館 2F 處理系辦行政事務",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "lin_yawen",
+      "name": "林雅雯",
+      "title": "系上包裹收件行政人員",
+      "type": "general",
+      "location": "ag_machinery_2f",
+      "x": 510,
+      "y": 210,
+      "health": 85,
+      "maxHealth": 85,
+      "stamina": 90,
+      "maxStamina": 90,
+      "strength": 42,
+      "intelligence": 80,
+      "appearance": 70,
+      "genderPresentation": "女性",
+      "friendliness": 68,
+      "fear": 10,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#0891b2",
+      "personality": "在珊珊姐辦公室對面負責系上包裹收發與通知。",
+      "dialogueProfile": "條理分明，看到同學來領實驗器材或包裹都會細心核對證件。",
+      "homeLocation": "ag_machinery_2f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 54,
+          "affinity": 68,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在農機館 2F 核對與發放系上包裹",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "prof_bio",
+      "name": "侯教授（生物領域）",
+      "title": "生物機電與生物技術教授",
+      "type": "professor",
+      "domain": "bio",
+      "location": "ag_machinery_1f",
+      "x": 180,
+      "y": 230,
+      "health": 95,
+      "maxHealth": 95,
+      "stamina": 90,
+      "maxStamina": 90,
+      "strength": 45,
+      "intelligence": 92,
+      "appearance": 65,
+      "genderPresentation": "男性",
+      "friendliness": 65,
+      "fear": 10,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#16a34a",
+      "personality": "治學嚴謹的生技領域教授，樂於考驗學生的生物科學與生物技術常識。",
+      "dialogueProfile": "溫和且注重邏輯，答對題目會大方發出研究獎勵金 200 元。",
+      "homeLocation": "ag_machinery_1f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 52,
+          "affinity": 65,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在辦公室研究與批閱資料",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "prof_mech",
+      "name": "顏教授（機械領域）",
+      "title": "農業機械與自動化教授",
+      "type": "professor",
+      "domain": "mech",
+      "location": "ag_machinery_1f",
+      "x": 580,
+      "y": 230,
+      "health": 100,
+      "maxHealth": 100,
+      "stamina": 95,
+      "maxStamina": 95,
+      "strength": 60,
+      "intelligence": 90,
+      "appearance": 62,
+      "genderPresentation": "男性",
+      "friendliness": 60,
+      "fear": 10,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#d97706",
+      "personality": "熱愛機構設計、力學與自動化機械的實作派教授。",
+      "dialogueProfile": "講話直爽，喜歡用機械比喻人生與力學原理。",
+      "homeLocation": "ag_machinery_1f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 48,
+          "affinity": 60,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在辦公室研究與批閱資料",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "prof_elec",
+      "name": "郭教授（電子領域）",
+      "title": "電子感測與控制教授",
+      "type": "professor",
+      "domain": "elec",
+      "location": "ag_machinery_2f",
+      "x": 185,
+      "y": 245,
+      "health": 90,
+      "maxHealth": 90,
+      "stamina": 90,
+      "maxStamina": 90,
+      "strength": 45,
+      "intelligence": 93,
+      "appearance": 64,
+      "genderPresentation": "男性",
+      "friendliness": 62,
+      "fear": 10,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#0284c7",
+      "personality": "專攻感測器、電路與訊號處理，桌上永遠放著示波器探棒。",
+      "dialogueProfile": "精確、重視訊雜比與接地細節，對異常訊號非常敏感。",
+      "homeLocation": "ag_machinery_2f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 50,
+          "affinity": 62,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在辦公室研究與批閱資料",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "prof_cs",
+      "name": "謝教授（資訊領域）",
+      "title": "生機資訊與 AI 運算教授",
+      "type": "professor",
+      "domain": "cs",
+      "location": "ag_machinery_2f",
+      "x": 565,
+      "y": 245,
+      "health": 90,
+      "maxHealth": 90,
+      "stamina": 90,
+      "maxStamina": 90,
+      "strength": 42,
+      "intelligence": 95,
+      "appearance": 68,
+      "genderPresentation": "男性",
+      "friendliness": 65,
+      "fear": 10,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#9333ea",
+      "personality": "思緒敏捷的演算法與人工智慧專家，喜歡提出邏輯與資工概念題。",
+      "dialogueProfile": "簡潔俐落，常把校園異常現象比作系統異常事件。",
+      "homeLocation": "ag_machinery_2f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 52,
+          "affinity": 65,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在辦公室研究與批閱資料",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "stu_gate_1",
+      "name": "周宇軒",
+      "title": "迷路的生機大一新生",
+      "type": "general",
+      "location": "ntu_campus",
+      "x": 540,
+      "y": 1795,
+      "health": 0,
+      "maxHealth": 75,
+      "stamina": 80,
+      "maxStamina": 80,
+      "strength": 45,
+      "intelligence": 65,
+      "appearance": 68,
+      "genderPresentation": "男性",
+      "friendliness": 35,
+      "fear": 50,
+      "alive": false,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#3b82f6",
+      "personality": "剛入學的菜鳥新生，對台大超大校園充滿好奇又常迷路。",
+      "dialogueProfile": "禮貌、有點緊張，喜歡打聽哪裡有好吃的或系館怎麼走。",
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 56,
+          "affinity": 70,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "lastDialogue": "* 周宇軒（迷路的生機大一新生）正看著你。"
+    },
+    {
+      "npcId": "stu_palm_1",
+      "name": "林昀晴",
+      "title": "椰林大道散步的學姊",
+      "type": "general",
+      "location": "ntu_campus",
+      "x": 1480,
+      "y": 1775,
+      "health": 80,
+      "maxHealth": 80,
+      "stamina": 85,
+      "maxStamina": 85,
+      "strength": 48,
+      "intelligence": 78,
+      "appearance": 82,
+      "genderPresentation": "女性",
+      "friendliness": 68,
+      "fear": 15,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "energy_drink",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#f43f5e",
+      "personality": "親切健談的學姊，熟知校園八卦、醉月湖傳說與各處資源。",
+      "dialogueProfile": "語氣輕鬆友善，會觀察玩家的儀容與最近是否看起來很開心。",
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 54,
+          "affinity": 68,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "stu_csie_1",
+      "name": "張凱文",
+      "title": "資工系研究生",
+      "type": "general",
+      "location": "ntu_campus",
+      "x": 2880,
+      "y": 985,
+      "health": 90,
+      "maxHealth": 90,
+      "stamina": 80,
+      "maxStamina": 80,
+      "strength": 52,
+      "intelligence": 89,
+      "appearance": 58,
+      "genderPresentation": "男性",
+      "friendliness": 48,
+      "fear": 25,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "csie_student_id",
+          "qty": 1
+        },
+        {
+          "itemId": "energy_drink",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#64748b",
+      "personality": "黑眼圈很重的資工碩士生，頸上掛著資工系門禁學生證。",
+      "dialogueProfile": "常抱怨 server 跑太慢與模型爆記憶體，對資工系館門禁非常謹慎。",
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 38,
+          "affinity": 48,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "stu_ee_1",
+      "name": "許哲維",
+      "title": "電機系大三學生",
+      "type": "general",
+      "location": "ntu_campus",
+      "x": 1960,
+      "y": 1195,
+      "health": 95,
+      "maxHealth": 95,
+      "stamina": 85,
+      "maxStamina": 85,
+      "strength": 56,
+      "intelligence": 86,
+      "appearance": 64,
+      "genderPresentation": "男性",
+      "friendliness": 50,
+      "fear": 20,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "ee_student_id",
+          "qty": 1
+        },
+        {
+          "itemId": "braised_pork_rice",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#4f46e5",
+      "personality": "剛做完電子實驗的電機系學生，口袋裡揣著電機系館學生證。",
+      "dialogueProfile": "講話常夾帶電流、電阻與專題爆肝心得。",
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 40,
+          "affinity": 50,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "stu_union_1",
+      "name": "吳阿明",
+      "title": "活大美食達人學長",
+      "type": "general",
+      "location": "student_union",
+      "x": 490,
+      "y": 195,
+      "health": 85,
+      "maxHealth": 85,
+      "stamina": 90,
+      "maxStamina": 90,
+      "strength": 55,
+      "intelligence": 65,
+      "appearance": 60,
+      "genderPresentation": "男性",
+      "friendliness": 72,
+      "fear": 15,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "bento_box",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#ea580c",
+      "personality": "天天報到活大餐廳的資深學長，對奇怪紅色飲料特別有研究。",
+      "dialogueProfile": "熱情愛聊食物與CP值，有時會提供小跑腿委託。",
+      "homeLocation": "student_union",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 58,
+          "affinity": 72,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "stu_teach_1",
+      "name": "陳小安",
+      "title": "共同教學館補眠同學",
+      "type": "general",
+      "location": "teaching_building",
+      "x": 240,
+      "y": 270,
+      "health": 75,
+      "maxHealth": 75,
+      "stamina": 70,
+      "maxStamina": 70,
+      "strength": 42,
+      "intelligence": 72,
+      "appearance": 70,
+      "genderPresentation": "女性",
+      "friendliness": 65,
+      "fear": 22,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "paperclip",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#14b8a6",
+      "personality": "剛下通識課的同學，常需要有人幫忙找東西或傳話。",
+      "dialogueProfile": "語氣有點愛睏但人很好，常出現在共同教學館。",
+      "homeLocation": "teaching_building",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 52,
+          "affinity": 65,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "librarian",
+      "name": "總圖櫃台館員",
+      "title": "台大總圖館員",
+      "type": "general",
+      "location": "main_library",
+      "x": 185,
+      "y": 350,
+      "health": 85,
+      "maxHealth": 85,
+      "stamina": 80,
+      "maxStamina": 80,
+      "strength": 45,
+      "intelligence": 82,
+      "appearance": 66,
+      "genderPresentation": "女性",
+      "friendliness": 58,
+      "fear": 15,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#854d0e",
+      "personality": "重視館內安靜與證件規範的專業館員。",
+      "dialogueProfile": "提醒大家保持安靜，並可指引閱讀區位置與校史特藏。",
+      "homeLocation": "main_library",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 46,
+          "affinity": 58,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "nurse_npc",
+      "name": "林護理師",
+      "title": "台大保健中心護理師",
+      "type": "general",
+      "location": "health_center",
+      "x": 240,
+      "y": 100,
+      "health": 95,
+      "maxHealth": 95,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 50,
+      "intelligence": 84,
+      "appearance": 76,
+      "genderPresentation": "女性",
+      "friendliness": 78,
+      "fear": 10,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "bandage",
+          "qty": 2
+        },
+        {
+          "itemId": "serum",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#e11d48",
+      "personality": "專業細心，看到受傷的學生會忍不住念幾句要小心安全。",
+      "dialogueProfile": "親切但對不愛惜身體的同學很嚴格，提醒大家用學生證掛號只要半價。",
+      "homeLocation": "health_center",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 62,
+          "affinity": 78,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "boss_bug_lake",
+      "name": "醉月湖噴水巨蟲",
+      "title": "Yeeha 異常 Bug #1",
+      "type": "boss",
+      "bossTag": "yeeha_bug_1",
+      "location": "ntu_campus",
+      "x": 1627,
+      "y": 925,
+      "health": 150,
+      "maxHealth": 150,
+      "stamina": 120,
+      "maxStamina": 120,
+      "strength": 58,
+      "intelligence": 45,
+      "appearance": 15,
+      "genderPresentation": "非人生物",
+      "friendliness": 0,
+      "fear": 0,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#06b6d4",
+      "personality": "從醉月湖水面浮現的巨大水屬性程式 Bug 怪物，會噴射高壓水柱。",
+      "dialogueProfile": "發出「咕嚕滋——Exception: WaterOverflow！」的怪聲。",
+      "combatProfile": {
+        "baseAttack": 16,
+        "defense": 0.9,
+        "specialChance": 0.35,
+        "specialName": "高壓湖水噴射",
+        "specialMultiplier": 1.4,
+        "inflictEffect": null,
+        "escapeDifficulty": 0.35,
+        "rewardMoney": 250
+      },
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 0,
+          "affinity": 0,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "待命／日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "boss_bug_library",
+      "name": "圖書館博學巨蟲",
+      "title": "Yeeha 異常 Bug #2",
+      "type": "boss",
+      "bossTag": "yeeha_bug_2",
+      "location": "ntu_campus",
+      "x": 2240,
+      "y": 1725,
+      "health": 190,
+      "maxHealth": 190,
+      "stamina": 140,
+      "maxStamina": 140,
+      "strength": 62,
+      "intelligence": 92,
+      "appearance": 25,
+      "genderPresentation": "非人生物",
+      "friendliness": 0,
+      "fear": 0,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#eab308",
+      "personality": "戴著老花眼鏡、趴在總圖前草皮猛啃參考書的高智商 Bug 巨蟲，擅長預判閃避。",
+      "dialogueProfile": "不斷低吟「SyntaxError: Logic Shield Activated...」。",
+      "combatProfile": {
+        "baseAttack": 19,
+        "defense": 0.72,
+        "dodgeBonus": 0.18,
+        "specialChance": 0.4,
+        "specialName": "精裝書頁衝擊波",
+        "specialMultiplier": 1.45,
+        "inflictEffect": null,
+        "escapeDifficulty": 0.4,
+        "rewardMoney": 350
+      },
+      "homeLocation": "ntu_campus",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 0,
+          "affinity": 0,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "待命／日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "boss_bug_rooftop",
+      "name": "農機頂樓劇毒巨蟲",
+      "title": "Yeeha 異常 Bug #3",
+      "type": "boss",
+      "bossTag": "yeeha_bug_3",
+      "location": "ag_machinery_rooftop",
+      "x": 360,
+      "y": 250,
+      "health": 230,
+      "maxHealth": 230,
+      "stamina": 160,
+      "maxStamina": 160,
+      "strength": 72,
+      "intelligence": 65,
+      "appearance": 10,
+      "genderPresentation": "非人生物",
+      "friendliness": 0,
+      "fear": 0,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "serum",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": null,
+      "spriteColor": "#84cc16",
+      "personality": "盤據農機館頂樓的毒屬性巨型 Bug，攻擊帶有劇毒腐蝕液。",
+      "dialogueProfile": "嘶嘶作響：「Fatal Poison Heap Corruption！」",
+      "combatProfile": {
+        "baseAttack": 22,
+        "defense": 0.8,
+        "specialChance": 0.45,
+        "specialName": "神經毒霧噴灑",
+        "specialMultiplier": 1.35,
+        "inflictEffect": {
+          "id": "poisoned",
+          "chance": 0.65
+        },
+        "escapeDifficulty": 0.45,
+        "rewardMoney": 500
+      },
+      "homeLocation": "ag_machinery_rooftop",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 0,
+          "affinity": 0,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "待命／日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "boss_mech_rig",
+      "name": "暴走試驗機械臂 MK-IV",
+      "title": "機械領域失控核心守護機",
+      "type": "boss",
+      "bossTag": "mech_core_boss",
+      "location": "zhiwu_1f",
+      "x": 340,
+      "y": 235,
+      "health": 185,
+      "maxHealth": 185,
+      "stamina": 150,
+      "maxStamina": 150,
+      "strength": 74,
+      "intelligence": 50,
+      "appearance": 40,
+      "genderPresentation": "機械體",
+      "friendliness": 0,
+      "fear": 0,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#64748b",
+      "personality": "被外星磁場干擾而暴走的農業自動化重型試驗機械，阻擋取得動力核心。",
+      "dialogueProfile": "發出液壓警報：「警告！液壓過載，執行清除協議！」",
+      "combatProfile": {
+        "baseAttack": 21,
+        "defense": 0.78,
+        "specialChance": 0.35,
+        "specialName": "液壓重錘連擊",
+        "specialMultiplier": 1.5,
+        "inflictEffect": {
+          "id": "injured",
+          "chance": 0.35
+        },
+        "escapeDifficulty": 0.35,
+        "rewardMoney": 300
+      },
+      "homeLocation": "zhiwu_1f",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 0,
+          "affinity": 0,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "待命／日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "boss_alien_prime",
+      "name": "艾克索斯 Prime（外星意識體）",
+      "title": "最終 Boss・星際宿主尋覓者",
+      "type": "boss",
+      "bossTag": "final_alien_boss",
+      "location": "bime_arena",
+      "x": 380,
+      "y": 175,
+      "health": 420,
+      "maxHealth": 420,
+      "stamina": 300,
+      "maxStamina": 300,
+      "strength": 95,
+      "intelligence": 98,
+      "appearance": 35,
+      "genderPresentation": "外星意識體",
+      "friendliness": 0,
+      "fear": 0,
+      "alive": true,
+      "inventory": [],
+      "equippedWeapon": null,
+      "spriteColor": "#a855f7",
+      "personality": "企圖以台大生機系為跳板奪取完美人類載體的外星高維意識體，擁有兩階段戰鬥型態。",
+      "dialogueProfile": "低沉的共鳴聲在腦海響起：「交出你們的意識與四大核心……人類的軀殼將迎來永恆。」",
+      "combatProfile": {
+        "baseAttack": 26,
+        "defense": 0.78,
+        "phases": [
+          {
+            "minHpRatio": 0.5,
+            "name": "第一階段：共振降臨",
+            "atkMult": 1,
+            "defMult": 0.8
+          },
+          {
+            "minHpRatio": 0,
+            "name": "第二階段：意識超載覺醒",
+            "atkMult": 1.32,
+            "defMult": 0.7
+          }
+        ],
+        "specialChance": 0.45,
+        "specialName": "星際意識裂解波",
+        "specialMultiplier": 1.45,
+        "inflictEffect": {
+          "id": "bleeding",
+          "chance": 0.35
+        },
+        "escapeDifficulty": 0.65,
+        "rewardMoney": 2000
+      },
+      "homeLocation": "bime_arena",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 0,
+          "affinity": 0,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "待命／日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "mib_agent",
+      "name": "黑衣組織特工",
+      "title": "長生計畫收容監守者",
+      "type": "special",
+      "location": "secret_base",
+      "x": 320,
+      "y": 235,
+      "health": 155,
+      "maxHealth": 155,
+      "stamina": 130,
+      "maxStamina": 130,
+      "strength": 76,
+      "intelligence": 82,
+      "appearance": 60,
+      "genderPresentation": "男性",
+      "friendliness": 25,
+      "fear": 5,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "bime_student_id",
+          "qty": 0
+        }
+      ],
+      "equippedWeapon": "wrench_3d",
+      "spriteColor": "#0f172a",
+      "personality": "冷靜、服從組織命令，負責說服「完美載體」與外星危機「合作」。",
+      "dialogueProfile": "西裝筆挺，語氣禮貌卻不容拒絕，口口聲聲稱一切都是為了「拯救地球」。",
+      "combatProfile": {
+        "baseAttack": 20,
+        "defense": 0.85,
+        "specialChance": 0.3,
+        "specialName": "電擊警棍突刺",
+        "specialMultiplier": 1.35,
+        "escapeDifficulty": 0.5,
+        "rewardMoney": 400
+      },
+      "homeLocation": "secret_base",
+      "statusEffects": [],
+      "memoryEvents": [],
+      "questState": {},
+      "lastRandomQuestDay": 0,
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 20,
+          "affinity": 25,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "待命／日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜"
+    },
+    {
+      "npcId": "anson_huang",
+      "name": "黃彥程",
+      "title": "日系現代藝術研究者/系學會總務",
+      "type": "special",
+      "protectedNpc": false,
+      "location": "zhiwu_2f",
+      "x": 410,
+      "y": 200,
+      "health": 90,
+      "maxHealth": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 60,
+      "intelligence": 36,
+      "appearance": 100,
+      "genderPresentation": "男性",
+      "friendliness": 0,
+      "fear": 75,
+      "alive": true,
+      "inventory": [
+        {
+          "itemId": "paintbrush",
+          "qty": 1
+        }
+      ],
+      "equippedWeapon": "paintbrush",
+      "spriteColor": "#ffbcbc",
+      "personality": "常常嗆李晉跟廖浩宇，一直在喝鮮奶茶，卡牌遊戲玩家。",
+      "dialogueProfile": "講話有條理，語氣冷靜，語氣平和。講話會時不時嗆李晉和廖浩宇。",
+      "sideQuestId": "side_anson",
+      "memoryEvents": [
+        {
+          "event": "曾遭到玩家當面搶劫",
+          "importance": 3,
+          "gameTime": 672
+        }
+      ],
+      "relationships": {
+        "player": {
+          "tags": [],
+          "trust": 24,
+          "affinity": 30,
+          "resentment": 0,
+          "familiarity": 10,
+          "evidenceEventIds": []
+        }
+      },
+      "currentActivity": "在校園日常活動中",
+      "shortTermGoal": "完成今日行程",
+      "longTermGoal": "在台大生機系過好生活",
+      "emotionalState": "平靜",
+      "homeLocation": "zhiwu_2f",
+      "lastDialogue": "筆在手上是我研究與寫作的工具，現在不會交出。你如果有正當的理由或需要，我們可以用對話解決——但請不要用威脅。你說清楚你的需求，我再決定下一步怎麼做。順便說一句，別把自己逼得太緊，研究界的兄弟們還有很多合作的機會。\n\n💴 【接取支線：系學會催款行動】\n黃彥程吸了一口鮮奶茶，語氣冷靜地說：「系學會的帳本還差一筆。活大那邊的『吳阿明』欠了我們 400 元活動費一直沒繳。麻煩你幫我去把錢收回來，報酬不會少你的，ありがとう。」",
+      "talkCount": 2
+    }
+  ],
+  "world": {
+    "gameDateTime": 676,
+    "currentMap": "ntu_campus",
+    "unlockedDoors": [],
+    "discoveredItems": [],
+    "collectedObjects": [],
+    "objects": [
+      {
+        "id": "obj_zhiwu_chair_1",
+        "name": "教室木頭椅子",
+        "aliases": [
+          "椅子",
+          "木椅",
+          "座位"
+        ],
+        "type": "furniture",
+        "locationId": "zhiwu_2f",
+        "visible": true,
+        "reachable": true,
+        "state": "normal",
+        "weight": 4,
+        "durability": 100,
+        "maxDurability": 100,
+        "movable": true,
+        "takeable": false,
+        "openable": false,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [],
+        "writable": false,
+        "writtenText": "",
+        "ownerId": "ntu_bime",
+        "affordances": [
+          "inspect",
+          "sit",
+          "move",
+          "push",
+          "pull",
+          "break"
+        ],
+        "description": "知武館走廊旁的木質靠背椅，可以坐下休息或搬動。",
+        "history": []
+      },
+      {
+        "id": "obj_zhiwu_whiteboard",
+        "name": "走廊白板",
+        "aliases": [
+          "白板",
+          "公告白板"
+        ],
+        "type": "board",
+        "locationId": "zhiwu_2f",
+        "visible": true,
+        "reachable": true,
+        "state": "normal",
+        "weight": 25,
+        "durability": 100,
+        "maxDurability": 100,
+        "movable": false,
+        "takeable": false,
+        "openable": false,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [],
+        "writable": true,
+        "writtenText": "系學會週五晚間 19:00 討論生機之夜場佈。",
+        "ownerId": "ntu_bime",
+        "affordances": [
+          "inspect",
+          "write",
+          "erase"
+        ],
+        "description": "知武館二樓的磁性白板，上面可用白板筆寫字或擦拭。",
+        "history": []
+      },
+      {
+        "id": "obj_ag2f_drawer",
+        "name": "教師休息室鐵櫃抽屜",
+        "aliases": [
+          "抽屜",
+          "鐵櫃",
+          "休息室抽屜"
+        ],
+        "type": "container",
+        "locationId": "ag_machinery_2f",
+        "visible": true,
+        "reachable": true,
+        "state": "closed",
+        "weight": 18,
+        "durability": 100,
+        "maxDurability": 100,
+        "movable": false,
+        "takeable": false,
+        "openable": true,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [
+          {
+            "itemId": "paperclip",
+            "qty": 1
+          },
+          {
+            "itemId": "energy_drink",
+            "qty": 1
+          }
+        ],
+        "writable": false,
+        "writtenText": "",
+        "ownerId": "ntu_bime",
+        "affordances": [
+          "inspect",
+          "open",
+          "close"
+        ],
+        "description": "農機館二樓教師休息室旁的辦公抽屜，看起來沒有上鎖。",
+        "history": []
+      },
+      {
+        "id": "obj_ag2f_printer",
+        "name": "系上多功能事務印表機",
+        "aliases": [
+          "印表機",
+          "事務機"
+        ],
+        "type": "device",
+        "locationId": "ag_machinery_2f",
+        "visible": true,
+        "reachable": true,
+        "state": "powered_on",
+        "weight": 35,
+        "durability": 100,
+        "maxDurability": 100,
+        "movable": false,
+        "takeable": false,
+        "openable": false,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [],
+        "writable": false,
+        "writtenText": "",
+        "ownerId": "ntu_bime",
+        "affordances": [
+          "inspect",
+          "use"
+        ],
+        "description": "農機館教師休息室內的公用印表機，電源燈亮著。",
+        "history": []
+      },
+      {
+        "id": "obj_bime1f_dispenser",
+        "name": "生機館 1F 飲水機",
+        "aliases": [
+          "飲水機",
+          "開飲機"
+        ],
+        "type": "facility",
+        "locationId": "bime_1f",
+        "visible": true,
+        "reachable": true,
+        "state": "powered_on",
+        "weight": 40,
+        "durability": 100,
+        "maxDurability": 100,
+        "movable": false,
+        "takeable": false,
+        "openable": false,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [],
+        "writable": false,
+        "writtenText": "",
+        "ownerId": "ntu_bime",
+        "affordances": [
+          "inspect",
+          "use"
+        ],
+        "description": "鄭江樓一樓樓梯與廁所旁的冰溫熱飲水機，隨時可以喝水補充一點體力。",
+        "history": []
+      },
+      {
+        "id": "obj_zhiwu3f_psu",
+        "name": "電電實驗室直流電源供應器",
+        "aliases": [
+          "電源供應器",
+          "示波器",
+          "電子儀器"
+        ],
+        "type": "equipment",
+        "locationId": "zhiwu_3f",
+        "visible": true,
+        "reachable": true,
+        "state": "standby",
+        "weight": 6,
+        "durability": 100,
+        "maxDurability": 100,
+        "movable": true,
+        "takeable": false,
+        "openable": false,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [],
+        "writable": false,
+        "writtenText": "",
+        "ownerId": "ntu_bime",
+        "affordances": [
+          "inspect",
+          "use",
+          "repair"
+        ],
+        "description": "知武館三樓電電實驗室的精密電源供應器與訊號產生器。",
+        "history": []
+      },
+      {
+        "id": "obj_bime5f_pc",
+        "name": "智農中心工作站電腦",
+        "aliases": [
+          "電腦",
+          "工作站",
+          "主機"
+        ],
+        "type": "computer",
+        "locationId": "bime_5f",
+        "visible": true,
+        "reachable": true,
+        "state": "powered_on",
+        "weight": 10,
+        "durability": 100,
+        "maxDurability": 100,
+        "movable": false,
+        "takeable": false,
+        "openable": false,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [],
+        "writable": false,
+        "writtenText": "",
+        "ownerId": "ntu_bime",
+        "affordances": [
+          "inspect",
+          "use"
+        ],
+        "description": "生機館五樓智農中心（電腦教室）的教學電腦。",
+        "history": []
+      },
+      {
+        "id": "obj_gate_glass",
+        "name": "警衛室玻璃窗",
+        "aliases": [
+          "玻璃",
+          "窗戶",
+          "建築物玻璃",
+          "玻璃窗"
+        ],
+        "type": "structure",
+        "locationId": "ntu_campus",
+        "visible": true,
+        "reachable": true,
+        "state": "intact",
+        "weight": 999,
+        "durability": 40,
+        "maxDurability": 40,
+        "movable": false,
+        "takeable": false,
+        "openable": true,
+        "isOpen": false,
+        "locked": false,
+        "containerItems": [],
+        "writable": false,
+        "writtenText": "",
+        "ownerId": "ntu",
+        "affordances": [
+          "inspect",
+          "open",
+          "close",
+          "break"
+        ],
+        "description": "校園建築的透明玻璃窗戶。",
+        "history": []
+      }
+    ],
+    "events": [],
+    "commitments": [],
+    "actionRecords": [
+      {
+        "id": "act_1796709575740",
+        "actor_id": "player",
+        "raw_input": "原地大喊一聲提振精神",
+        "interpreted_intent": "原地大喊一聲提振精神",
+        "outcome": "success",
+        "time_cost": 3,
+        "state_changes": [],
+        "created_at": 492
+      },
+      {
+        "id": "act_1796710061686",
+        "actor_id": "player",
+        "raw_input": "嘲諷廖浩宇",
+        "interpreted_intent": "以嘲諷口吻對 NPC 廖浩宇進行挑釁性對話與情境互動",
+        "outcome": "success",
+        "time_cost": 3,
+        "state_changes": [],
+        "created_at": 538
+      },
+      {
+        "id": "act_1796710081469",
+        "actor_id": "player",
+        "raw_input": "檢查四周",
+        "interpreted_intent": "檢查當前地點的四周環境與可互動物件。",
+        "outcome": "success",
+        "time_cost": 3,
+        "state_changes": [],
+        "created_at": 543
+      }
+    ],
+    "vehicles": [
+      {
+        "vehicleId": "bike_gate_unlocked",
+        "type": "bicycle",
+        "name": "未上鎖的舊淑女車",
+        "mapId": "ntu_campus",
+        "x": 3195,
+        "y": 1545,
+        "locked": false,
+        "owned": true,
+        "color": "#38bdf8"
+      },
+      {
+        "vehicleId": "bike_teaching_locked",
+        "type": "bicycle",
+        "name": "上鎖的微笑單車",
+        "mapId": "ntu_campus",
+        "x": 1640,
+        "y": 2170,
+        "locked": true,
+        "owned": false,
+        "color": "#f59e0b"
+      },
+      {
+        "vehicleId": "bike_zhiwu_locked",
+        "type": "bicycle",
+        "name": "上鎖的競速公路車",
+        "mapId": "ntu_campus",
+        "x": 3220,
+        "y": 1390,
+        "locked": true,
+        "owned": false,
+        "color": "#ef4444"
+      },
+      {
+        "vehicleId": "car_palm_sedan",
+        "type": "car",
+        "name": "白色校園公務轎車",
+        "mapId": "ntu_campus",
+        "x": 1750,
+        "y": 1785,
+        "locked": true,
+        "owned": false,
+        "color": "#e2e8f0"
+      },
+      {
+        "vehicleId": "car_gym_suv",
+        "type": "car",
+        "name": "黑色運動休旅車",
+        "mapId": "ntu_campus",
+        "x": 1060,
+        "y": 380,
+        "locked": true,
+        "owned": false,
+        "color": "#334155"
+      }
+    ],
+    "wantedPursuers": [],
+    "wantedState": {
+      "hiddenMinutes": 0,
+      "fourStarMinutes": 0,
+      "policeKilled": 0,
+      "lastCatchGameTime": 659
+    },
+    "activeEvents": [],
+    "mainQuestProgress": {
+      "stage": 0,
+      "letterRead": false,
+      "coresCollected": [],
+      "bioSampleCollected": false,
+      "mechRigDefeated": false,
+      "signalDecrypted": false,
+      "mindPuzzleSolved": false
+    },
+    "sideQuestProgress": {
+      "side_liao": {
+        "stage": 2
+      },
+      "side_lijin": {
+        "stage": 1
+      },
+      "side_mike": {
+        "stage": 0,
+        "trainingCount": 0,
+        "lastTrainTime": -999
+      },
+      "side_mystery": {
+        "stage": 0,
+        "cluesFound": [],
+        "sharedEscape": false
+      },
+      "side_yeeha": {
+        "stage": 0,
+        "bugsDefeated": []
+      },
+      "side_dean": {
+        "stage": 0,
+        "bioObserved": false
+      },
+      "side_anson": {
+        "stage": 1,
+        "collectedDebt": false
+      }
+    },
+    "randomQuests": [],
+    "profQuizStats": {},
+    "secretRoute": {
+      "eligible": false,
+      "triggered": false,
+      "active": false,
+      "stage": 0,
+      "resistProgress": 0,
+      "escaped": false,
+      "confiscatedMoney": 0,
+      "confiscatedInventory": []
+    },
+    "romanceNpcId": null,
+    "factLog": [
+      "[第 1 天 08:00 (上午)] 玩家「小屌宇」以台大生機系學生身分於台大校門口展開冒險。",
+      "[第 1 天 08:02 (上午)] 通緝升至 1 星：你偷走了一台未上鎖的腳踏車！",
+      "[第 1 天 08:13 (上午)] 通緝升至 2 星：你攻擊了 周宇軒！",
+      "[第 1 天 08:17 (上午)] 通緝升至 4 星：你擊殺了「周宇軒」！武裝校警開始追捕你！",
+      "[第 1 天 08:17 (上午)] 在衝突中擊敗了 周宇軒。",
+      "[第 1 天 08:21 (上午)] 在戰鬥中倒下並於台大校門口重生（遺失現金 500 元）。",
+      "[第 1 天 08:36 (上午)] 通緝升至 2 星：你攻擊了 廖浩宇！",
+      "[第 1 天 09:03 (上午)] 通緝升至 2 星：你攻擊了 武爺！",
+      "[第 1 天 09:07 (上午)] 在戰鬥中倒下並於台大校門口重生（遺失現金 0 元）。",
+      "[第 1 天 09:24 (上午)] 通緝升至 5 星：你竟敢試圖攻擊「生機系系主任」！全校駐衛警車輛全面出動！",
+      "[第 1 天 09:25 (上午)] 在戰鬥中倒下並於台大校門口重生（遺失現金 0 元）。",
+      "[第 1 天 09:34 (上午)] 通緝升至 2 星：你攻擊了 Mike！",
+      "[第 1 天 10:15 (上午)] 通緝升至 2 星：你攻擊了 李晉！",
+      "[第 1 天 10:17 (上午)] 在戰鬥中倒下並於台大校門口重生（遺失現金 0 元）。",
+      "[第 1 天 10:26 (上午)] 通緝升至 5 星：你竟敢試圖攻擊「陳宣佑」！全校駐衛警車輛全面出動！",
+      "[第 1 天 10:31 (上午)] 在戰鬥中倒下並於台大校門口重生（遺失現金 0 元）。",
+      "[第 1 天 10:52 (上午)] 通緝升至 2 星：你攻擊了 ???！",
+      "[第 1 天 11:12 (上午)] 通緝升至 3 星：你對 黃彥程 進行搶劫！校警已接獲報案出動！",
+      "[第 1 天 11:12 (上午)] 搶劫了 黃彥程，奪得 黑糖珍珠奶茶。",
+      "[第 1 天 11:12 (上午)] 在戰鬥中倒下並於台大校門口重生（遺失現金 128 元）。"
+    ]
+  },
+  "logs": [
+    {
+      "id": "1796710704041_mqww",
+      "timeText": "第 1 天 10:53 (上午)",
+      "kind": "warning",
+      "text": "💢 ??? 使出「攻擊」！對你造成 14 點傷害（生命剩餘：75/89）。"
+    },
+    {
+      "id": "1796710715481_juqz",
+      "timeText": "第 1 天 10:53 (上午)",
+      "kind": "combat",
+      "text": "🗡️ [第 2 回合] 玩家用踢擊發出強勁的一擊，腳尖帶起風聲，將對方的防禦瞬間撕開。結合身體的力量與節奏，讓對手在衝擊中失去重心，勝負一念之間。"
+    },
+    {
+      "id": "1796710715514_jitb",
+      "timeText": "第 1 天 10:53 (上午)",
+      "kind": "combat",
+      "text": "💥 命中 ???！造成 17 點傷害（對方剩餘 HP：76/110）。"
+    },
+    {
+      "id": "1796710715539_nuib",
+      "timeText": "第 1 天 10:54 (上午)",
+      "kind": "warning",
+      "text": "💢 ??? 使出「攻擊」！對你造成 13 點傷害（生命剩餘：62/89）。"
+    },
+    {
+      "id": "1796710725788_dq96",
+      "timeText": "第 1 天 10:54 (上午)",
+      "kind": "combat",
+      "text": "🗡️ [第 3 回合] 玩家在戰鬥中迅速聚攏全身力量，猛向對手發起正面突擊，意在打破對方防禦的破綻，氣勢十足地擊出一記霸道的重擊。"
+    },
+    {
+      "id": "1796710725817_ltt9",
+      "timeText": "第 1 天 10:54 (上午)",
+      "kind": "combat",
+      "text": "💨 ??? 側身閃開了這次攻擊！"
+    },
+    {
+      "id": "1796710725851_jx0c",
+      "timeText": "第 1 天 10:55 (上午)",
+      "kind": "warning",
+      "text": "💢 ??? 使出「攻擊」！對你造成 15 點傷害（生命剩餘：47/89）。"
+    },
+    {
+      "id": "1796710725864_0w2e",
+      "timeText": "第 1 天 10:55 (上午)",
+      "kind": "warning",
+      "text": "⚠️ 獲得負面效果：【受傷】"
+    },
+    {
+      "id": "1796710729061_fdqo",
+      "timeText": "第 1 天 10:55 (上午)",
+      "kind": "combat",
+      "text": "🗡️ [第 4 回合] 玩家以集中力量的身形蓄勢，向前方猛擊，企圖藉由力量與節奏打破對手防線，抓住對方破綻的一瞬間，發出雷霆般的正面攻擊，氣勢逼人。"
+    },
+    {
+      "id": "1796710729080_69gu",
+      "timeText": "第 1 天 10:55 (上午)",
+      "kind": "combat",
+      "text": "💥 命中 ???！造成 25 點傷害（對方剩餘 HP：51/110）。"
+    },
+    {
+      "id": "1796710729108_106q",
+      "timeText": "第 1 天 10:56 (上午)",
+      "kind": "warning",
+      "text": "💢 ??? 使出「攻擊」！對你造成 15 點傷害（生命剩餘：32/89）。"
+    },
+    {
+      "id": "1796710731682_0jm7",
+      "timeText": "第 1 天 10:56 (上午)",
+      "kind": "combat",
+      "text": "🗡️ [第 5 回合] 玩家聚集力量，使出正面猛擊，瞄準對方的破綻，力道集中、節奏克制，帶著一股不屈的鬥志直擊對手。"
+    },
+    {
+      "id": "1796710731698_ir5n",
+      "timeText": "第 1 天 10:56 (上午)",
+      "kind": "combat",
+      "text": "💥 命中 ???！造成 23 點傷害（對方剩餘 HP：28/110）。"
+    },
+    {
+      "id": "1796710731744_5hdc",
+      "timeText": "第 1 天 10:57 (上午)",
+      "kind": "warning",
+      "text": "💢 ??? 使出「攻擊」！對你造成 15 點傷害（生命剩餘：17/89）。"
+    },
+    {
+      "id": "1796710734444_ptgy",
+      "timeText": "第 1 天 10:57 (上午)",
+      "kind": "warning",
+      "text": "😮‍💨 體力不足，本回合攻勢力道大幅減弱！"
+    },
+    {
+      "id": "1796710734474_f4qp",
+      "timeText": "第 1 天 10:57 (上午)",
+      "kind": "combat",
+      "text": "🗡️ [第 6 回合] 玩家集中力量，對着對手的破綻發動正面猛擊，拳腳與身軀的動力在一瞬間爆發，震撼的聲響伴隨空氣的撕裂，仿佛能把敵人撕開防線般一擊定勝負。"
+    },
+    {
+      "id": "1796710734486_gddp",
+      "timeText": "第 1 天 10:57 (上午)",
+      "kind": "combat",
+      "text": "💥 命中 ???！造成 12 點傷害（對方剩餘 HP：16/110）。"
+    },
+    {
+      "id": "1796710734506_eu2e",
+      "timeText": "第 1 天 10:58 (上午)",
+      "kind": "reward",
+      "text": "🌀 你靈活閃開了 ??? 的攻擊！（總閃避率 30%）"
+    },
+    {
+      "id": "1796710737745_emj5",
+      "timeText": "第 1 天 10:58 (上午)",
+      "kind": "warning",
+      "text": "😮‍💨 體力不足，本回合攻勢力道大幅減弱！"
+    },
+    {
+      "id": "1796710737775_4a1n",
+      "timeText": "第 1 天 10:58 (上午)",
+      "kind": "combat",
+      "text": "🗡️ [第 7 回合] 玩家集中力量，一記正面猛擊，爆發力十足，似乎要直接打出對手的破綻。全身肌肉緊繃，拳頭與踢擊的協調在空氣中劃出一條致命的弧線，帶著戲劇性的衝擊感。"
+    },
+    {
+      "id": "1796710737798_h321",
+      "timeText": "第 1 天 10:58 (上午)",
+      "kind": "combat",
+      "text": "💥 命中 ???！造成 9 點傷害（對方剩餘 HP：7/110）。"
+    },
+    {
+      "id": "1796710737818_du57",
+      "timeText": "第 1 天 10:59 (上午)",
+      "kind": "warning",
+      "text": "💢 ??? 使出「攻擊」！對你造成 13 點傷害（生命剩餘：4/89）。"
+    },
+    {
+      "id": "1796710741457_pub9",
+      "timeText": "第 1 天 10:59 (上午)",
+      "kind": "warning",
+      "text": "😮‍💨 體力不足，本回合攻勢力道大幅減弱！"
+    },
+    {
+      "id": "1796710741484_9pn1",
+      "timeText": "第 1 天 10:59 (上午)",
+      "kind": "combat",
+      "text": "🗡️ [第 8 回合] 玩家聚攏全身力道，正面猛擊對手的破綻，拳腳如雷霆般砸出，揮汗與風聲混成一聲猛響，氣勢逼人，仿佛空氣都因之收縮。目標若尚存，必然感到一陣震撼與痛苦，但結局仍留給對手去承受。"
+    },
+    {
+      "id": "1796710741496_rg6k",
+      "timeText": "第 1 天 10:59 (上午)",
+      "kind": "combat",
+      "text": "💥 命中 ???！造成 12 點傷害（對方剩餘 HP：0/110）。"
+    },
+    {
+      "id": "1796710741510_l7tm",
+      "timeText": "第 1 天 10:59 (上午)",
+      "kind": "warning",
+      "text": "🚨 【觸發 2★ 通緝追捕戰】請使用 WASD／方向鍵操控畫面正上方的紅心閃避！撐過 30 秒即可解除通緝！"
+    },
+    {
+      "id": "1796710744127_ydem",
+      "timeText": "第 1 天 10:59 (上午)",
+      "kind": "system",
+      "text": "🚓 你被校園行政糾察人員攔下處理！依規定罰款 1000 元（實際扣除 0 元），通緝已解除。"
+    },
+    {
+      "id": "1796726131769_2pbc",
+      "timeText": "第 1 天 10:59 (上午)",
+      "kind": "system",
+      "text": "已讀取存檔槽 3：小屌宇（台大校園（1:1 真實地圖））。"
+    },
+    {
+      "id": "1796726153050_hnuj",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "system",
+      "text": "🚶 【移動完成】已透過步行抵達【知武館 2F（202學生空間／廖浩宇／李晉）】（距離約 439 公尺，消耗體力 0，耗時 12 分鐘，因體力不足緩慢前行）。"
+    },
+    {
+      "id": "1796726153057_by1f",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "system",
+      "text": "🧑 此處人物：李晉（原創工作室管理者／軍火商）、武爺（知武館二樓神祕人物）、黃彥程（日系現代藝術研究者/系學會總務）"
+    },
+    {
+      "id": "1796726153062_dup8",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "system",
+      "text": "📦 可互動物件：🛋️ 202 教室學生空間沙發、⛱️ 知武館 2F 陽台（遮陽傘桌椅與回收桶）、🚪 二樓教室門牌"
+    },
+    {
+      "id": "1796726154486_3juk",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "dialogue",
+      "text": "💬 開始與【黃彥程（日系現代藝術研究者/系學會總務）】互動。你可以輸入自然語言「說話」、切換「行動」，或點擊「離開」。"
+    },
+    {
+      "id": "1796726164678_xbjj",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "system",
+      "text": "🗣️ 你對 黃彥程 說：「你好」"
+    },
+    {
+      "id": "1796726164711_ysyz",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "dialogue",
+      "text": "黃彥程：「你好，小屌宇，現在知武館2F相對安靜，我這邊在整理研究筆記。順便說一句，李晉和廖浩宇那兩位最近的卡牌對局又吵成一團，我看著就想把條理整理清楚給你看。別怕，我只是冷靜地觀察，沒什麼好怕的。」"
+    },
+    {
+      "id": "1796726164727_cgkr",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "system",
+      "text": "💡 （先繼續和 黃彥程 對話幾句，聽聽對方有什麼請求或委託吧。）"
+    },
+    {
+      "id": "1796726244370_q5x1",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "system",
+      "text": "🗣️ 你對 黃彥程 說：「把你手上的筆交出來!」"
+    },
+    {
+      "id": "1796726244391_iej2",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "dialogue",
+      "text": "黃彥程：「筆在手上是我研究與寫作的工具，現在不會交出。你如果有正當的理由或需要，我們可以用對話解決——但請不要用威脅。你說清楚你的需求，我再決定下一步怎麼做。順便說一句，別把自己逼得太緊，研究界的兄弟們還有很多合作的機會。」"
+    },
+    {
+      "id": "1796726244405_usgk",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "reward",
+      "text": "💴 【接取支線：系學會催款行動】\n黃彥程吸了一口鮮奶茶，語氣冷靜地說：「系學會的帳本還差一筆。活大那邊的『吳阿明』欠了我們 400 元活動費一直沒繳。麻煩你幫我去把錢收回來，報酬不會少你的，ありがとう。」"
+    },
+    {
+      "id": "1796726263105_it95",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "system",
+      "text": "⚡ 你對 黃彥程 採取行動：威脅他把筆交出來"
+    },
+    {
+      "id": "1796726263129_dl2t",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "warning",
+      "text": "玩家以威脅語氣逼迫黃彥程交出筆，現場氣氛緊張。"
+    },
+    {
+      "id": "1796726263151_hhd5",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "warning",
+      "text": "🚨 通緝等級上升至 3 ★！你對 黃彥程 進行搶劫！校警已接獲報案出動！"
+    },
+    {
+      "id": "1796726263194_13tc",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "warning",
+      "text": "💰 搶劫得手！你從驚恐的 黃彥程 身上奪走了「黑糖珍珠奶茶」與 128 元現金！（目前通緝 3 ★）"
+    },
+    {
+      "id": "1796726263212_c2uo",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "warning",
+      "text": "🚨 【觸發 3★ 通緝追捕戰】請使用 WASD／方向鍵操控畫面正上方的紅心閃避！撐過 30 秒即可解除通緝！"
+    },
+    {
+      "id": "1796726264917_91f4",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "warning",
+      "text": "💥 被校警彈幕擊中！ 生命 -12（剩餘 0/89）"
+    },
+    {
+      "id": "1796726264961_uw1q",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "warning",
+      "text": "🚨 【觸發 3★ 通緝追捕戰】請使用 WASD／方向鍵操控畫面正上方的紅心閃避！撐過 30 秒即可解除通緝！"
+    },
+    {
+      "id": "1796726264982_1gei",
+      "timeText": "第 1 天 11:12 (上午)",
+      "kind": "error",
+      "text": "💀 【重傷倒地與校門口重生】\n你在激戰中體力透支倒下，被路過的熱心同學與校護送回台大校門口急救。身上的 128 元現金在混亂中遺失，但所有裝備、學生證、任務進度與記憶都完好保留！"
+    },
+    {
+      "id": "1796726269816_uimo",
+      "timeText": "第 1 天 11:13 (上午)",
+      "kind": "warning",
+      "text": "🚨 【觸發 3★ 通緝追捕戰】請使用 WASD／方向鍵操控畫面正上方的紅心閃避！撐過 30 秒即可解除通緝！"
+    },
+    {
+      "id": "1796726271900_cnkc",
+      "timeText": "第 1 天 11:13 (上午)",
+      "kind": "warning",
+      "text": "💥 被校警彈幕擊中！ 生命 -12（剩餘 77/89）"
+    },
+    {
+      "id": "1796726288000_26fe",
+      "timeText": "第 1 天 11:14 (上午)",
+      "kind": "warning",
+      "text": "💥 被校警彈幕擊中！ 生命 -12（剩餘 65/89）"
+    },
+    {
+      "id": "1796726299826_jdqo",
+      "timeText": "第 1 天 11:16 (上午)",
+      "kind": "system",
+      "text": "🚓 你在追捕模式下成功閃避撐過 30 秒，順利甩開所有校警解除通緝！"
+    }
+  ]
+}
